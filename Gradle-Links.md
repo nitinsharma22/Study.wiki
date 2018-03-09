@@ -1,0 +1,1 @@
+[Gradle Performance Tips](https://guides.gradle.org/performance/)
