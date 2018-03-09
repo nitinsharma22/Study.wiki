@@ -1,3 +1,8 @@
+### Gradle Command Line
+// generate profile report
+$ gradle --profile <tasks>
+
+
 ### build.gradle
 
 test.maxParallelForks = 4
