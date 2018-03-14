@@ -1,9 +1,9 @@
-### Gradle Command Line
+## Gradle Command Line
 // generate profile report
 `$ gradle --profile <tasks>`
 
 
-### build.gradle
+## build.gradle
 
 `test.maxParallelForks = 4`
 // to disable the report generation.performance improvement
@@ -26,12 +26,14 @@
     options.incremental = true
 }+
 
-### gradle.properties
-org.gradle.jvmargs=-Xmx2048M
-
 ### How to access environment variables 
 println System.env.DA_ENV
 
 ### How to access JVM System properties
 systemProperties = System.properties
+
+## gradle.properties
+org.gradle.jvmargs=-Xmx2048M
+
+
 
